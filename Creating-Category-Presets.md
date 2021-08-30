@@ -1,17 +1,19 @@
 # Creating New Category Presets
 
-## Useful Links
-Organization Spreadsheet: https://docs.google.com/spreadsheets/d/1EoOHbldvlxyENVEGpJfy3OgU77sxkYhbF56rr39n-ck/edit#gid=508407274
+This guide will walk you through creating a new preset category in the practice hack without any assembly knowledge. All you need is an emulator and your time.
+
+## Links
+Preset Organization Spreadsheet: https://docs.google.com/spreadsheets/d/1EoOHbldvlxyENVEGpJfy3OgU77sxkYhbF56rr39n-ck/edit#gid=508407274
 
 Download Snes9x-rr v1.51 from https://github.com/TASVideos/snes9x-rr/releases/tag/snes9x-151-v7.1 (get the .zip and extract it)
 
-## Creating an Emulator Movie
-1. Run Snes9x.exe and load your SM rom.
-2. Go to File > Movie > Record New Movie.
-3. Give it a name and make sure 'Record from reset' is selected and 'Clear SRAM' is unchecked.
-4. Once you click OK, the game resets and starts recording your gameplay.
+## How it Works
+Category presets are made by recording a run in an emulator movie and using a lua script during playback. The script extracts the relevant data at specific timestamps and formats it into two ASM files. These files contain the code for the menus as well as the data needed to load the preset. The preset data is a list of memory addresses and values to be written. When a preset is loaded, the data from the first preset is consumed, followed by the next preset's data. This continues until the selected preset is reached, and all subsequent data has been loaded.
 
-While the movie is running, you can make savestates and reload them at will. Start up the game (hopefully intro cleared but not required) and play the run. When you get to a point where you want a preset created, put Samus in the optimal position to start the next room and wait there for 1-2s. You can pause the emulator while sitting there and record the frame number in the spreadsheet. Once you've got the frame number recorded, you can continue on to the next one.
+## Creating an Emulator Movie
+Run Snes9x.exe and load your SM rom. Navigate through the File menu to the Movie submenu and select Record New Movie. Give it a name and make sure 'Record from reset' is selected and 'Clear SRAM' is unchecked. Once you click OK, the game resets and starts recording your gameplay.
+
+While the movie is running, you can make emulator savestates and reload them at will. Start up the game (hopefully intro cleared but not required) and play the run. When you get to a point where you want a preset created, put Samus in the optimal position to start the next room and wait there for 1-2s. You can pause the emulator while sitting there and record the frame number in the spreadsheet. Once you've got the frame number recorded, you can continue on to the next one.
 
 ## Teledump Script
 The script is in the tools folder on GitHub, named teledump.lua. Open it in any text editor. At the top of the script you'll see codenames for each of the existin preset categories. Create a new one for your category and add it to the list. The one on the left in "quotes" is the currently selected category, which should be the newest. Scroll past the memory addresses until you see the list of local SEGMENTS. Make a copy of one of the existing categories and replace text as necessary to match what you have in the sheet. Scroll down again until you see the list of local STEPS. These are the individual presets you made in the spreadsheet. The frame number is listed first in [brackets], followed by segment number that determines which segment submenu it will belong to. The name goes at the end in "quotes".
