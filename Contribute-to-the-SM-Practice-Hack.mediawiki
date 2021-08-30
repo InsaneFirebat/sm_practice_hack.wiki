@@ -1,0 +1,5 @@
+==Welcome to the sm_practice_hack wiki!==
+
+This is a WIP experiment for documenting the source code here. It is aimed at helping new contributors find their way around.
+
+Insert a test link here: [[Overview]]
