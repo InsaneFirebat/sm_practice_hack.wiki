@@ -32,10 +32,10 @@ Routines related to loading presets live here. Category preset data is incsrc'd 
 This file contains hijacks related to the HUD and minimap. Graphics for the HUD and map are included here as binary data files with the incbin command.
 
 ## misc.asm
-Despite the mundane name, this file contains a lot of critical code/data. Pause/unpause hooks
+Despite the mundane name, this file contains a lot of critical code/data. Pause/unpause hooks, music/sound fx, artificial lag, copy protection, debug routines, door ASM and more!
 
 ## init.asm
-This file contains the SRAM initialization routine. All SRAM addresses used should be initialized to a known value before being used.
+This file contains the SRAM initialization routine. All SRAM addresses should be initialized to a known/sane values before being used.
 
 ## rng.asm
 This file is for hijacks and code related to RNG features such as Phantoon's pattern selection.
