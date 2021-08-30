@@ -1,5 +1,3 @@
-# Creating New Category Presets
-
 This guide will walk you through creating a new preset category in the practice hack without any assembly knowledge. All you need is an emulator and your time.
 
 ## Links
