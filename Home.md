@@ -1,11 +1,10 @@
 **Welcome to the sm_practice_hack wiki!**
 
-This is a WIP experiment for documenting the source code here. It is aimed at helping new contributors find their way around.
-***
+This is a WIP documentation of the practice hack source code. It is aimed at helping new contributors find their way around.
 
 * [[SRC Folder Overview]] = Descriptions of each ASM file in the src folder
-* [[Freespace Usage]] = List of freespace in the vanilla rom and how it's being used
 * [[Creating Category Presets]] = Walkthrough for creating new category presets from start to finish
+* [[Freespace Usage]] = List of freespace in the vanilla rom and how it's being used
 ***
 
 **SM Hacking Resources**
