@@ -13,9 +13,6 @@ This file is for the game loop hijack where the game state code is located and e
 ## save.asm
 This is the savestate code which can be excluded if DFEATURE_SD2SNES is set to 0 as an assembler option in the build script.
 
-## minimap.asm
-This file contains hijacks related to the HUD and minimap. Graphics for the HUD and map are included here as binary data files with the incbin command.
-
 ## infohud.asm
 The bulk of the practice hack's features live here or are included here. Hijacks for timers, segments, and the HUD update routine are at the top. Subroutines are bundled into a common org. The main game loop routine handles input display, HUD display modes, and other features that need to be executed every frame. InfoHUD modes and room strats are incsrc'd from a separate file but still bundled in the common org when assembled. The very bottom of the file contains pointer tables for HUD graphics.
 
@@ -30,6 +27,9 @@ The data for each menu option is defined here. This is the primary starting poin
 
 ## presets.asm
 Routines related to loading presets live here. Category preset data is incsrc'd at the bottom.
+
+## minimap.asm
+This file contains hijacks related to the HUD and minimap. Graphics for the HUD and map are included here as binary data files with the incbin command.
 
 ## misc.asm
 Despite the mundane name, this file contains a lot of critical code/data. Pause/unpause hooks
