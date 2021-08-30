@@ -2,10 +2,10 @@
 This is the starting point for the assembler. Other .asm files are referenced from here with the incsrc command.
 
 ## macros.asm
-This file contains macros for the assembler. When a macro is used elsewhere, the assembler replaces it with the code that is defined here. The most commonly used macros are used to change the width (8bit/16bit) of the accumulator (A) and index (X/Y) registers.
+This file contains macros for the assembler. When a macro is used elsewhere, the assembler replaces it with the code that is defined here. The most commonly used macros are for changing the width (8bit/16bit) of the accumulator (A) and index (X/Y) registers.
 
 ## defines.asm
-Defines are string replacements used by the assembler. They are used to label memory addresses and constant values so they are more human readable. During assembly, they will be converted into the proper binary values.
+Defines are string replacements used by the assembler. They are used to label memory addresses and constant values so they are more humanly readable. During assembly, they will be converted into the proper binary values.
 
 ## gamemode.asm
 This file is for the game loop hijack where the game state code is located and executed. It's used to check inputs for matching controller shortcuts and execute them. At the end of any shortcut routines, the carry flag is either set to skip processing game state code, or cleared to continue execution when returning from the hijack.
@@ -27,6 +27,12 @@ The data for each menu option is defined here. This is the primary starting poin
 
 ## presets.asm
 Routines related to loading presets live here. Category preset data is incsrc'd at the bottom.
+
+## presets/\*presets\*_menu.asm
+These files list the pointers and menu macros for a preset category. They are generated automatically by the teledump lua script.
+
+## presets/\*presets\*_data.asm
+These files list the data that is loaded into memory by the preset routines. Each preset contains only the data that changed since the previous preset. These files are generated automatically by the teledump lua script.
 
 ## minimap.asm
 This file contains hijacks related to the HUD and minimap. Graphics for the HUD and map are included here as binary data files with the incbin command.
