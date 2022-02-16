@@ -5,6 +5,7 @@ This is a WIP documentation of the practice hack source code. It is aimed at hel
 * [[Descriptions of each ASM file in the src folder|SRC Folder Overview]]
 * [[Walkthrough for creating new category presets from start to finish|Creating Category Presets]]
 * [[List of freespace in the vanilla rom and how we utilize it|Freespace Usage]]
+* [[Freespace usage for the HackROMBase branch|HackROMBase Freespace Usage]]
 
 ***
 
