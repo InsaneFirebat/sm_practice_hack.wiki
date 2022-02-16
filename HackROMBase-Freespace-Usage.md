@@ -72,7 +72,7 @@ $F754-$FFFF, 8ACh bytes free
 
 ## Bank $8C
 $F3E9-$FFFF, C17h bytes free
-$FF00, ???h, **misc.asm ** " spacetime bank8C start"
+* $FF00, ???h, **misc.asm ** " spacetime bank8C start"
 
 
 ## Bank $8D
