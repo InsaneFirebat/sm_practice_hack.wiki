@@ -30,6 +30,7 @@ $F70F-$FFFF, 8F1h bytes free
 ## Bank $83
 $AD66-$FFFF, 529Ah bytes free
 * $B000, D2h, **rng.asm** " rng start"
+* $B400, 6DAh, **custompresets.asm** " custompresets start"
 
 
 ## Bank $84
